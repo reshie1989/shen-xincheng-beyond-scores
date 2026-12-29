@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "generator": {
+    "name": "book-to-skill",
+    "version": "2.2.0"
+  },
+  "generated_on": "2026-12-29",
+  "extraction_mode": "text",
+  "total_sources": 1,
+  "sources": [
+    {
+      "filename": "超越分数 (沈辛成) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+      "sha256": "17eacd3ce260c6a5679c0f52dab16e89d73ba41a75fec12dd7e0d642f57685b0",
+      "format": "epub",
+      "extraction_method": "ebooklib"
+    }
+  ]
+}
